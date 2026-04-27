@@ -1,0 +1,6 @@
+{
+  "name": "Charter Booking Widget",
+  "description": "A customizable flight charter booking widget with airport autocomplete, trip types (one-way, round trip, multi-leg), and scheduling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
